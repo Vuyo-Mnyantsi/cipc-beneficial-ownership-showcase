@@ -11,7 +11,7 @@ Manually tracing ownership through nested holding companies, share registers, an
 This platform deploys three specialized AI agents that work together sequentially to act as a **Digital Company Secretary**:
 
 1. **Senior Corporate Data Extractor:** Ingests corporate PDFs (MOIs, Share Certificates, COR14.3 forms) and extracts structured shareholder data.
-2. **CIPC Beneficial Ownership Auditor:** Traces complex direct and indirect ownership layers down to the unique **Natural Persons** holding \( 5%) effective interest.
+2. **CIPC Beneficial Ownership Auditor:** Traces complex direct and indirect ownership layers down to the unique **Natural Persons** holding ( 5%) effective interest.
 3. **CIPC Filing & Reconciliation Officer:** Compiles the mandated Corporate Register layout, cross-checks details against SARS records, and triggers a `HUMAN REVIEW REQUIRED` alert if IDs or trust layers are missing.
 
 ## 🏗️ System Workflow
